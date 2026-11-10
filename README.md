@@ -14,7 +14,7 @@ ext install yathink3.carbon-react-color-theme
 To use JetBrains Mono as your font:
 
 1. Download and install the JetBrains Mono TTF file from the link below:
-   [Install JetBrains Mono](https://portfone.vercel.app/JetBrainsMono.ttf)
+   [Install JetBrains Mono](https://yathink3.github.io/assets/JetBrainsMono.ttf)
 2. In your settings, add the following configuration:
    ```json
    "editor.fontFamily": "JetBrains Mono, Menlo, Monaco, Courier New, monospace",
@@ -31,7 +31,7 @@ To use JetBrains Mono as your font:
 To use Fira Code as as your font:
 
 1. Download and install the Fira Code TTF file from the link below:
-   [Install FiraCode](https://portfone.vercel.app/FiraCode.ttf)
+   [Install FiraCode](https://yathink3.github.io/assets/FiraCode.ttf)
 2. In your settings, add the following configuration:
    ```json
    "editor.fontFamily": "'Fira Code', Consolas, 'Courier New', monospace",
@@ -48,7 +48,7 @@ To use Fira Code as as your font:
 To use LigaComicMono as your font:
 
 1. Download and install the JetBrains Mono TTF file from the link below:
-   [Install LigaComicMono](https://portfone.vercel.app/LigaComicMono.ttf)
+   [Install LigaComicMono](https://yathink3.github.io/assets/LigaComicMono.ttf)
 2. In your settings, add the following configuration:
    ```json
    "editor.fontFamily": "Liga Comic Mono, Menlo, Monaco, Courier New, monospace",
