@@ -207,7 +207,7 @@
     "gitDecoration.deletedResourceForeground": "#f26d78b3",
     "gitDecoration.untrackedResourceForeground": "#7fd962b3",
     "gitDecoration.ignoredResourceForeground": "#7e828b80",
-    "gitDecoration.conflictingResourceForeground": "",
+    "gitDecoration.conflictingResourceForeground": "#ffb454b3",
     "gitDecoration.submoduleResourceForeground": "#d2a6ffb3",
     "settings.headerForeground": "#bfbdb6",
     "settings.modifiedItemIndicator": "#73b8ff",
